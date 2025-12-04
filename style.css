@@ -71,7 +71,7 @@ p{
 }
 .top-banner{
   width: 100%;
-  background-image: url(img/banner.jpg);
+  background-image: url(banner.jpg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -416,3 +416,4 @@ background: linear-gradient(90deg, #00C9FF 0%, #D969FF 100%);}
   font-size: 14px;
   color: #999;
 }
+
